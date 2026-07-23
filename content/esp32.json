@@ -1,0 +1,23 @@
+{
+  "page_title": "Maqueta Interactiva Inteligente — Pablo Gutierrez",
+  "number": "02 / 06",
+  "tags": ["ESP32", "Firmware", "BLE", "PCB Design"],
+  "title_html": "Maqueta Interactiva<br><em>Inteligente</em>",
+  "intro": "Diseño de sistemas embebidos sobre ESP32: firmware personalizado, OTA updates y comunicación BLE / Wi-Fi para aplicaciones industriales.",
+  "content": {
+    "h1": "Descripción",
+    "p1": "",
+    "h2": "Características técnicas",
+    "list2": [
+      "Comunicación BLE y Wi-Fi dual",
+      "Actualización remota OTA (Over The Air)",
+      "Diseño de PCB a medida con KiCad"
+    ],
+    "h3": "Resultado",
+    "p3": ""
+  },
+  "gallery_label": "Galería",
+  "video_label": "Video del proyecto",
+  "video_placeholder": "Video próximamente",
+  "footer_copy": "© 2025 Pablo Gutierrez"
+}

@@ -107,7 +107,7 @@
   }
 </style>
 </head>
-<body>
+<body data-content="beenet">
 
 <!-- NAV -->
 <nav>
@@ -118,16 +118,16 @@
 <!-- HERO -->
 <section class="project-hero">
   <div class="project-meta">
-    <span class="project-number">01 / 06</span>
-    <div class="project-tags">
+    <span class="project-number" data-key="number">01 / 06</span>
+    <div class="project-tags" data-key="tags">
       <span class="tag">IoT</span>
       <span class="tag">LoRa</span>
       <span class="tag">Hardware</span>
       <span class="tag">Dashboard</span>
     </div>
   </div>
-  <h1 class="project-title">Bee<em>Net</em></h1>
-  <p class="project-intro">
+  <h1 class="project-title" data-key="title_html">Bee<em>Net</em></h1>
+  <p class="project-intro" data-key="intro">
     Red de sensores IoT para monitoreo de colmenas en tiempo real.
     Hardware embebido, comunicación LoRa y dashboard de visualización de datos apícolas.
   </p>
@@ -141,22 +141,21 @@
 
 <!-- DESCRIPCIÓN -->
 <div class="content">
-  <h2>El problema</h2>
-  <p>
-    <!-- Edita este texto con la descripción real del proyecto -->
+  <h2 data-key="content.h1">El problema</h2>
+  <p data-key="content.p1">
     Los apicultores deben inspeccionar físicamente cada colmena para conocer su estado,
     lo que implica tiempo, estrés para las abejas y pérdida de información en tiempo real.
   </p>
 
-  <h2>La solución</h2>
-  <p>
+  <h2 data-key="content.h2">La solución</h2>
+  <p data-key="content.p2">
     BeeNet es un sistema de sensores modulares con forma hexagonal (inspirados en el panal)
     que se instalan en la colmena y transmiten datos de temperatura, humedad, peso y sonido
     a través de una red LoRa hacia un dashboard web.
   </p>
 
-  <h2>Características técnicas</h2>
-  <ul>
+  <h2 data-key="content.h3">Características técnicas</h2>
+  <ul data-key="content.list3">
     <li>Microcontrolador ESP32 con comunicación LoRa 915 MHz</li>
     <li>Sensores: temperatura, humedad, vibración y peso</li>
     <li>Autonomía de batería: más de 6 meses en modo bajo consumo</li>
@@ -164,9 +163,8 @@
     <li>Dashboard en tiempo real con alertas configurables</li>
   </ul>
 
-  <h2>Resultado</h2>
-  <p>
-    <!-- Agrega los resultados reales aquí -->
+  <h2 data-key="content.h4">Resultado</h2>
+  <p data-key="content.p4">
     Sistema instalado y probado en colmenas reales durante la temporada 2024,
     reduciendo las inspecciones físicas en un 70%.
   </p>
@@ -174,7 +172,7 @@
 
 <!-- GALERÍA DE IMÁGENES -->
 <div class="img-section">
-  <div class="img-section-label">Galería</div>
+  <div class="img-section-label" data-key="gallery_label">Galería</div>
 
   <!-- Imagen ancha -->
   <div class="img-full">
@@ -198,7 +196,7 @@
 
 <!-- VIDEO -->
 <div class="video-section">
-  <div class="video-section-label">Video del proyecto</div>
+  <div class="video-section-label" data-key="video_label">Video del proyecto</div>
 
   <!-- OPCIÓN A: video de YouTube — reemplaza VIDEO_ID con el ID real -->
   <!-- <div class="video-wrapper"><iframe src="https://www.youtube.com/embed/VIDEO_ID" allowfullscreen></iframe></div> -->
@@ -209,7 +207,7 @@
   <!-- Placeholder mientras no hay video -->
   <div class="video-placeholder">
     <div class="play-icon"></div>
-    <span>Video próximamente — reemplaza este bloque con tu iframe o &lt;video&gt;</span>
+    <span data-key="video_placeholder">Video próximamente — reemplaza este bloque con tu iframe o &lt;video&gt;</span>
   </div>
 </div>
 
@@ -220,9 +218,10 @@
 </div>
 
 <footer>
-  <span class="footer-copy">© 2025 Pablo Gutierrez</span>
+  <span class="footer-copy" data-key="footer_copy">© 2025 Pablo Gutierrez</span>
   <a href="index.html" style="font-size:12px;color:var(--grey);text-decoration:none;">← Volver al portafolio</a>
 </footer>
 
+<script src="content-loader.js" defer></script>
 </body>
 </html>

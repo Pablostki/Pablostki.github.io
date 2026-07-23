@@ -1,0 +1,24 @@
+{
+  "page_title": "Diseño de Producto — Pablo Gutierrez",
+  "number": "05 / 06",
+  "tags": ["UX", "Prototipado", "Sketching", "Ergonomía"],
+  "title_html": "Diseño de<br><em>Producto</em>",
+  "intro": "Metodología de diseño centrado en el usuario aplicada al desarrollo de productos físico-digitales desde concepto hasta MVP.",
+  "content": {
+    "h1": "Descripción",
+    "p1": "",
+    "h2": "Proceso de diseño",
+    "list2": [
+      "Research y entrevistas con usuarios",
+      "Sketching y exploración de conceptos",
+      "Prototipado rápido y pruebas de usabilidad",
+      "Refinamiento hasta MVP funcional"
+    ],
+    "h3": "Resultado",
+    "p3": ""
+  },
+  "gallery_label": "Galería",
+  "video_label": "Video del proyecto",
+  "video_placeholder": "Video próximamente",
+  "footer_copy": "© 2025 Pablo Gutierrez"
+}

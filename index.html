@@ -508,7 +508,7 @@
   }
 </style>
 </head>
-<body>
+<body data-content="index">
 
 <!-- NAV -->
 <nav>
@@ -522,21 +522,21 @@
 
 <!-- HERO -->
 <section class="hero">
-  <div class="hero-tag">Portafolio 2025 — Ingeniería &amp; Diseño</div>
-  <h1 class="hero-name">Pablo<br><em>Gutierrez</em></h1>
+  <div class="hero-tag" data-key="hero.tag">Portafolio 2025 — Ingeniería &amp; Diseño</div>
+  <h1 class="hero-name" data-key="hero.name_html">Pablo<br><em>Gutierrez</em></h1>
   <div class="hero-meta">
-    <p class="hero-desc">
+    <p class="hero-desc" data-key="hero.desc_html">
       Ingeniero Electrónico · Magíster en Diseño Avanzado<br>
       Electrónica, IA y fabricación digital en Itera Studio.
     </p>
-    <span class="hero-scroll">Scroll para ver proyectos</span>
+    <span class="hero-scroll" data-key="hero.scroll">Scroll para ver proyectos</span>
   </div>
 </section>
 
 <!-- PROJECTS HEADER -->
 <div class="section-header" id="proyectos">
-  <span class="section-label">Proyectos seleccionados</span>
-  <span class="section-count">06</span>
+  <span class="section-label" data-key="projects_label">Proyectos seleccionados</span>
+  <span class="section-count" data-key="projects_count">06</span>
 </div>
 
 <!-- PROJECTS -->
@@ -553,12 +553,12 @@
     </div>
     <div class="project-info">
       <div>
-        <div class="project-number">01 / 06</div>
-        <h2 class="project-title">BeeNet</h2>
-        <p class="project-desc">
+        <div class="project-number" data-key="project1.number">01 / 06</div>
+        <h2 class="project-title" data-key="project1.title_html">BeeNet</h2>
+        <p class="project-desc" data-key="project1.desc">
           Sistema local de detección inteligente de parasitos y otros factores para abejas, capaz de detectar y mandar señal luminica hacia el usuario.
           Al no utilizar señales inalambricas este sistema no afecta a las abejas.
-        <div class="project-tags">
+        <div class="project-tags" data-key="project1.tags">
           <span class="tag">IoT</span>
           <span class="tag">Raspberry Pi</span>
           <span class="tag">Programación</span>
@@ -567,7 +567,7 @@
           <span class="tag">IA</span>
         </div>
       </div>
-      <a href="beenet.html" class="project-link">Ver proyecto →</a>
+      <a href="beenet.html" class="project-link" data-key="project1.link_label">Ver proyecto →</a>
     </div>
   </div>
 
@@ -582,20 +582,20 @@
     </div>
     <div class="project-info">
       <div>
-        <div class="project-number">02 / 06</div>
-        <h2 class="project-title">Maqueta Interactiva<br>Inteligente</h2>
-        <p class="project-desc">
+        <div class="project-number" data-key="project2.number">02 / 06</div>
+        <h2 class="project-title" data-key="project2.title_html">Maqueta Interactiva<br>Inteligente</h2>
+        <p class="project-desc" data-key="project2.desc">
           Diseño de sistemas embebidos sobre ESP32: firmware personalizado,
           OTA updates y comunicación BLE / Wi-Fi para aplicaciones industriales.
         </p>
-        <div class="project-tags">
+        <div class="project-tags" data-key="project2.tags">
           <span class="tag">ESP32</span>
           <span class="tag">Firmware</span>
           <span class="tag">BLE</span>
           <span class="tag">PCB Design</span>
         </div>
       </div>
-      <a href="esp32.html" class="project-link">Ver proyecto →</a>
+      <a href="esp32.html" class="project-link" data-key="project2.link_label">Ver proyecto →</a>
     </div>
   </div>
 
@@ -603,19 +603,19 @@
   <div style="padding: 80px 0; border-bottom: 1px solid var(--light);">
     <div class="project-featured-header" style="padding: 0;">
       <div>
-        <div class="project-number">03 / 06</div>
-        <h2 class="project-title" style="font-size: clamp(36px,5vw,72px); font-weight:300; letter-spacing:-0.03em; line-height:1.05;">
+        <div class="project-number" data-key="project3.number">03 / 06</div>
+        <h2 class="project-title" data-key="project3.title_html" style="font-size: clamp(36px,5vw,72px); font-weight:300; letter-spacing:-0.03em; line-height:1.05;">
           <em>Sentires</em>
         </h2>
       </div>
       <div style="text-align:right;">
-        <div class="project-tags" style="justify-content:flex-end;">
+        <div class="project-tags" data-key="project3.tags" style="justify-content:flex-end;">
           <span class="tag">Python</span>
           <span class="tag">OpenCV</span>
           <span class="tag">YOLO</span>
           <span class="tag">Edge AI</span>
         </div>
-        <a href="ai-vision.html" class="project-link">Ver proyecto →</a>
+        <a href="ai-vision.html" class="project-link" data-key="project3.link_label">Ver proyecto →</a>
       </div>
     </div>
     <div class="img-box ratio-wide has-image" style="margin-top:40px;"><img src="img/ai-main.jpg" alt="AI Computer Vision"></div>
@@ -623,7 +623,7 @@
       <div class="img-box ratio-landscape has-image"><img src="img/ai-inferencia.jpg" alt="Resultado inferencia"></div>
       <div class="img-box ratio-landscape has-image"><img src="img/ai-pipeline.jpg" alt="Pipeline de datos"></div>
     </div>
-    <p class="project-desc" style="margin-top:28px;">
+    <p class="project-desc" data-key="project3.desc" style="margin-top:28px;">
       Experiencia colectiva a través de indumentaria inteligente para obras interactivas
       de danza contemporánea. Enciende luces según el estado de les espectadores.
     </p>
@@ -640,20 +640,20 @@
     </div>
     <div class="project-info">
       <div>
-        <div class="project-number">04 / 06</div>
-        <h2 class="project-title">Fabricación<br>Digital</h2>
-        <p class="project-desc">
+        <div class="project-number" data-key="project4.number">04 / 06</div>
+        <h2 class="project-title" data-key="project4.title_html">Fabricación<br>Digital</h2>
+        <p class="project-desc" data-key="project4.desc">
           Diseño y manufactura de piezas mediante impresión 3D FDM/SLA,
           CNC y corte láser. Desde CAD hasta pieza funcional.
         </p>
-        <div class="project-tags">
+        <div class="project-tags" data-key="project4.tags">
           <span class="tag">CAD</span>
           <span class="tag">3D Print</span>
           <span class="tag">CNC</span>
           <span class="tag">Láser</span>
         </div>
       </div>
-      <a href="fabricacion.html" class="project-link">Ver proyecto →</a>
+      <a href="fabricacion.html" class="project-link" data-key="project4.link_label">Ver proyecto →</a>
     </div>
   </div>
 
@@ -664,20 +664,20 @@
     </div>
     <div class="project-info">
       <div>
-        <div class="project-number">05 / 06</div>
-        <h2 class="project-title">Diseño de<br>Producto</h2>
-        <p class="project-desc">
+        <div class="project-number" data-key="project5.number">05 / 06</div>
+        <h2 class="project-title" data-key="project5.title_html">Diseño de<br>Producto</h2>
+        <p class="project-desc" data-key="project5.desc">
           Metodología de diseño centrado en el usuario aplicada
           al desarrollo de productos físico-digitales desde concepto hasta MVP.
         </p>
-        <div class="project-tags">
+        <div class="project-tags" data-key="project5.tags">
           <span class="tag">UX</span>
           <span class="tag">Prototipado</span>
           <span class="tag">Sketching</span>
           <span class="tag">Ergonomía</span>
         </div>
       </div>
-      <a href="producto.html" class="project-link">Ver proyecto →</a>
+      <a href="producto.html" class="project-link" data-key="project5.link_label">Ver proyecto →</a>
     </div>
   </div>
 
@@ -692,19 +692,19 @@
     </div>
     <div class="project-info">
       <div>
-        <div class="project-number">06 / 06</div>
-        <h2 class="project-title">Itera<br>Studio</h2>
-        <p class="project-desc">
+        <div class="project-number" data-key="project6.number">06 / 06</div>
+        <h2 class="project-title" data-key="project6.title_html">Itera<br>Studio</h2>
+        <p class="project-desc" data-key="project6.desc">
           Proyectos de consultoría y desarrollo tecnológico realizados
           bajo Itera Studio: electrónica, software y diseño para clientes regionales.
         </p>
-        <div class="project-tags">
+        <div class="project-tags" data-key="project6.tags">
           <span class="tag">Consultoría</span>
           <span class="tag">Startup</span>
           <span class="tag">R&amp;D</span>
         </div>
       </div>
-      <a href="itera.html" class="project-link">Ver proyectos →</a>
+      <a href="itera.html" class="project-link" data-key="project6.link_label">Ver proyectos →</a>
     </div>
   </div>
 
@@ -713,8 +713,8 @@
 <!-- ABOUT -->
 <section class="about" id="sobre-mi">
   <div class="about-left">
-    <div class="about-label">Sobre mí</div>
-    <p class="about-text">
+    <div class="about-label" data-key="about.label">Sobre mí</div>
+    <p class="about-text" data-key="about.text">
       Combino ingeniería electrónica con diseño avanzado para crear productos
       que resuelven problemas reales, desde el circuito hasta la experiencia de uso.
     </p>
@@ -723,7 +723,7 @@
 
     <div class="about-detail">
       <div class="about-detail-label">Formación</div>
-      <div class="about-detail-value">
+      <div class="about-detail-value" data-key="about.formacion">
         Magíster en Diseño Avanzado<br>
         Ingeniería Electrónica
       </div>
@@ -731,12 +731,12 @@
 
     <div class="about-detail">
       <div class="about-detail-label">Empresa</div>
-      <div class="about-detail-value">Itera Studio — Fundador</div>
+      <div class="about-detail-value" data-key="about.empresa">Itera Studio — Fundador</div>
     </div>
 
     <div class="about-detail">
       <div class="about-detail-label">Habilidades</div>
-      <div class="skills">
+      <div class="skills" data-key="about.skills">
         <div class="skill">
           <span class="skill-name">Electrónica &amp; Firmware</span>
           <div class="skill-bar-track"><div class="skill-bar-fill" style="width:90%"></div></div>
@@ -766,15 +766,15 @@
 <!-- CONTACT -->
 <section class="contact" id="contacto">
   <div class="contact-left">
-    <div class="about-label">Contacto</div>
-    <h2 class="contact-title">Hablemos<br>de tu <em>proyecto</em></h2>
+    <div class="about-label" data-key="contact.label">Contacto</div>
+    <h2 class="contact-title" data-key="contact.title_html">Hablemos<br>de tu <em>proyecto</em></h2>
   </div>
   <div class="contact-right">
-    <p style="font-size:15px; color:var(--grey); line-height:1.7;">
+    <p style="font-size:15px; color:var(--grey); line-height:1.7;" data-key="contact.desc">
       Disponible para proyectos de consultoría, desarrollo de hardware,
       inteligencia artificial aplicada y diseño de producto.
     </p>
-    <ul class="contact-links">
+    <ul class="contact-links" data-key="contact.links">
       <li>
         <a href="mailto:pablo.guti.j@gmail.com">
           <span class="link-label">pablo.guti.j@gmail.com</span>
@@ -799,9 +799,10 @@
 
 <!-- FOOTER -->
 <footer>
-  <span class="footer-copy">© 2025 Pablo Gutierrez. Todos los derechos reservados.</span>
-  <span class="footer-right">Diseño &amp; Ingeniería</span>
+  <span class="footer-copy" data-key="footer.copy">© 2025 Pablo Gutierrez. Todos los derechos reservados.</span>
+  <span class="footer-right" data-key="footer.right">Diseño &amp; Ingeniería</span>
 </footer>
 
+<script src="content-loader.js" defer></script>
 </body>
 </html>

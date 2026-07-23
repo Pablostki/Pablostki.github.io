@@ -56,7 +56,7 @@
   @media (max-width: 768px) { .img-grid-2, .img-grid-3 { grid-template-columns: 1fr; } .project-title { font-size: clamp(40px, 10vw, 72px); } .content { padding: 60px 5%; } }
 </style>
 </head>
-<body>
+<body data-content="ai-vision">
 
 <nav>
   <a href="index.html" class="nav-logo">Pablo Gutierrez</a>
@@ -65,13 +65,13 @@
 
 <section class="project-hero">
   <div class="project-meta">
-    <span class="project-number">03 / 06</span>
-    <div class="project-tags">
+    <span class="project-number" data-key="number">03 / 06</span>
+    <div class="project-tags" data-key="tags">
       <span class="tag">Python</span><span class="tag">OpenCV</span><span class="tag">YOLO</span><span class="tag">Edge AI</span>
     </div>
   </div>
-  <h1 class="project-title"><em>Sentires</em></h1>
-  <p class="project-intro">
+  <h1 class="project-title" data-key="title_html"><em>Sentires</em></h1>
+  <p class="project-intro" data-key="intro">
     Experiencia colectiva a través de indumentaria inteligente, dispositivo de indumentaria
     inteligente para obras interactivas de danza contemporánea, situado en las extremidades
     superiores de bailarines. Enciende luces de acuerdo al estado de les espectadores,
@@ -85,32 +85,32 @@
 </div>
 
 <div class="content">
-  <h2>Descripción</h2>
-  <p>
+  <h2 data-key="content.h1">Descripción</h2>
+  <p data-key="content.p1">
     Sentires es un dispositivo de indumentaria inteligente para obras interactivas de danza
     contemporánea. El sistema se sitúa en las extremidades superiores de les bailarines y
     enciende luces de acuerdo al estado emocional de les espectadores, quienes portan
     pulseras con sensores biométricos.
   </p>
-  <p>
+  <p data-key="content.p2">
     Esto permite que el público interactúe con la obra sin mayor esfuerzo y perciba
     visualmente los cambios que su participación genera en la función en tiempo real.
   </p>
 
-  <h2>Stack tecnológico</h2>
-  <ul>
+  <h2 data-key="content.h2">Stack tecnológico</h2>
+  <ul data-key="content.list2">
     <li>Python + OpenCV para procesamiento de imágenes</li>
     <li>YOLOv8 para detección de objetos en tiempo real</li>
     <li>Optimización con TensorRT / ONNX para Edge AI</li>
     <li>Despliegue en Raspberry Pi 4 y Jetson Nano</li>
   </ul>
 
-  <h2>Resultado</h2>
-  <p><!-- Agrega resultados --></p>
+  <h2 data-key="content.h3">Resultado</h2>
+  <p data-key="content.p3"></p>
 </div>
 
 <div class="img-section">
-  <div class="img-section-label">Galería</div>
+  <div class="img-section-label" data-key="gallery_label">Galería</div>
   <div class="img-full">
     <div class="img-box ratio-wide" data-label="img/ai-galeria1.jpg — demo detección"></div>
   </div>
@@ -126,9 +126,9 @@
 </div>
 
 <div class="video-section">
-  <div class="video-section-label">Video del proyecto</div>
+  <div class="video-section-label" data-key="video_label">Video del proyecto</div>
   <!-- <div class="video-wrapper"><iframe src="https://www.youtube.com/embed/VIDEO_ID" allowfullscreen></iframe></div> -->
-  <div class="video-placeholder"><div class="play-icon"></div><span>Video próximamente</span></div>
+  <div class="video-placeholder"><div class="play-icon"></div><span data-key="video_placeholder">Video próximamente</span></div>
 </div>
 
 <div class="project-nav">
@@ -137,8 +137,10 @@
 </div>
 
 <footer>
-  <span class="footer-copy">© 2025 Pablo Gutierrez</span>
+  <span class="footer-copy" data-key="footer_copy">© 2025 Pablo Gutierrez</span>
   <a href="index.html" style="font-size:12px;color:var(--grey);text-decoration:none;">← Volver al portafolio</a>
 </footer>
+
+<script src="content-loader.js" defer></script>
 </body>
 </html>

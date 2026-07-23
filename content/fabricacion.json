@@ -1,0 +1,24 @@
+{
+  "page_title": "Fabricación Digital — Pablo Gutierrez",
+  "number": "04 / 06",
+  "tags": ["CAD", "3D Print", "CNC", "Láser"],
+  "title_html": "Fabricación<br><em>Digital</em>",
+  "intro": "Diseño y manufactura de piezas mediante impresión 3D FDM/SLA, CNC y corte láser. Desde CAD hasta pieza funcional.",
+  "content": {
+    "h1": "Descripción",
+    "p1": "",
+    "h2": "Tecnologías utilizadas",
+    "list2": [
+      "Modelado 3D en Fusion 360 / SolidWorks",
+      "Impresión FDM (PLA, PETG, TPU) y SLA (resina)",
+      "Fresado CNC en aluminio y MDF",
+      "Corte láser en acrílico y madera"
+    ],
+    "h3": "Resultado",
+    "p3": ""
+  },
+  "gallery_label": "Galería",
+  "video_label": "Video del proyecto",
+  "video_placeholder": "Video próximamente",
+  "footer_copy": "© 2025 Pablo Gutierrez"
+}

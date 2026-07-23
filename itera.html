@@ -56,7 +56,7 @@
   @media (max-width: 768px) { .img-grid-2, .img-grid-3 { grid-template-columns: 1fr; } .project-title { font-size: clamp(40px, 10vw, 72px); } .content { padding: 60px 5%; } }
 </style>
 </head>
-<body>
+<body data-content="itera">
 
 <nav>
   <a href="index.html" class="nav-logo">Pablo Gutierrez</a>
@@ -65,13 +65,13 @@
 
 <section class="project-hero">
   <div class="project-meta">
-    <span class="project-number">06 / 06</span>
-    <div class="project-tags">
+    <span class="project-number" data-key="number">06 / 06</span>
+    <div class="project-tags" data-key="tags">
       <span class="tag">Consultoría</span><span class="tag">Startup</span><span class="tag">R&amp;D</span>
     </div>
   </div>
-  <h1 class="project-title">Itera<br><em>Studio</em></h1>
-  <p class="project-intro">
+  <h1 class="project-title" data-key="title_html">Itera<br><em>Studio</em></h1>
+  <p class="project-intro" data-key="intro">
     Proyectos de consultoría y desarrollo tecnológico: electrónica,
     software y diseño para clientes regionales desde Itera Studio.
   </p>
@@ -82,23 +82,23 @@
 </div>
 
 <div class="content">
-  <h2>Sobre Itera Studio</h2>
-  <p><!-- Edita con la descripción real --></p>
+  <h2 data-key="content.h1">Sobre Itera Studio</h2>
+  <p data-key="content.p1"></p>
 
-  <h2>Servicios</h2>
-  <ul>
+  <h2 data-key="content.h2">Servicios</h2>
+  <ul data-key="content.list2">
     <li>Desarrollo de hardware y firmware a medida</li>
     <li>Integración de inteligencia artificial en productos</li>
     <li>Diseño industrial y fabricación de prototipos</li>
     <li>Consultoría tecnológica para startups y pymes</li>
   </ul>
 
-  <h2>Proyectos destacados</h2>
-  <p><!-- Agrega proyectos realizados bajo Itera --></p>
+  <h2 data-key="content.h3">Proyectos destacados</h2>
+  <p data-key="content.p3"></p>
 </div>
 
 <div class="img-section">
-  <div class="img-section-label">Galería</div>
+  <div class="img-section-label" data-key="gallery_label">Galería</div>
   <div class="img-full">
     <div class="img-box ratio-wide" data-label="img/itera-galeria1.jpg — imagen del estudio"></div>
   </div>
@@ -114,8 +114,8 @@
 </div>
 
 <div class="video-section">
-  <div class="video-section-label">Video del proyecto</div>
-  <div class="video-placeholder"><div class="play-icon"></div><span>Video próximamente</span></div>
+  <div class="video-section-label" data-key="video_label">Video del proyecto</div>
+  <div class="video-placeholder"><div class="play-icon"></div><span data-key="video_placeholder">Video próximamente</span></div>
 </div>
 
 <div class="project-nav">
@@ -124,8 +124,10 @@
 </div>
 
 <footer>
-  <span class="footer-copy">© 2025 Pablo Gutierrez</span>
+  <span class="footer-copy" data-key="footer_copy">© 2025 Pablo Gutierrez</span>
   <a href="index.html" style="font-size:12px;color:var(--grey);text-decoration:none;">← Volver al portafolio</a>
 </footer>
+
+<script src="content-loader.js" defer></script>
 </body>
 </html>
