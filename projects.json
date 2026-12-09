@@ -1,0 +1,166 @@
+{
+"site": {
+  "url": "https://pablostki.github.io",
+  "email": "pablo.guti.j@gmail.com",
+  "linkedin": "https://www.linkedin.com/in/pablo--guti",
+  "github": "https://github.com/Pablostki",
+  "meta": "Pablo Gutiérrez Jiménez — Ingeniero Electrónico y Magíster en Diseño Avanzado (UC). Sistemas embebidos, IA en el borde, diseño de PCB y fabricación digital.",
+  "hero": "Ingeniero Electrónico y Magíster en Diseño Avanzado. Desarrollo hardware de punta a punta: electrónica, firmware, visión artificial, CAD y fabricación, hasta un prototipo que funciona en terreno.",
+  "facts": [["6+", "años en diseño industrial y fabricación digital"], ["MADA UC", "Magíster con distinción máxima"], ["Edge AI", "Raspberry Pi · Hailo · Jetson · RKNN"], ["CAD → pieza", "Fusion 360 · Rhino · CNC · láser · 3D"]],
+  "about_title": "Ingeniería y diseño en el mismo banco de trabajo.",
+  "about": [
+    "Soy Ingeniero en Electrónica (INACAP) y Magíster en Diseño Avanzado (Pontificia Universidad Católica de Chile), titulado con distinción máxima. Durante casi seis años coordiné el laboratorio de fabricación digital FabHaus UC, donde acompañé decenas de proyectos de diseño, arquitectura e ingeniería desde la idea hasta el prototipo.",
+    "Mi trabajo integra electrónica, firmware, visión artificial y fabricación: diseño el circuito, programo el microcontrolador, entreno el modelo, modelo la carcasa y la fabrico. Me interesan los sistemas que salen del laboratorio y funcionan en contextos reales: una faena minera, un apiario, una sala de clases o un escenario."
+  ],
+  "skills": [
+    ["Electrónica y PCB", "Diseño de circuitos y PCB, gestión de energía (Li-ion, solar off-grid), sensores, LED direccionables, integración de sistemas."],
+    ["Firmware y software", "ESP32 / ESP32-S3 (FreeRTOS), STM32, RP2040, Arduino, Raspberry Pi, Python, C/C++, apps Android (Kotlin + Jetpack Compose)."],
+    ["IA y visión", "YOLO (detección y seguimiento), Hailo-8L, NVIDIA Jetson, Rockchip RKNN, OpenCV, Open3D, entrenamiento local en GPU."],
+    ["Diseño y CAD", "Fusion 360 (incl. FEA), Rhino + Grasshopper, Inventor, diseño centrado en el usuario, prototipado rápido."],
+    ["Fabricación digital", "Impresión 3D FDM y resina, CNC, corte y grabado láser CO2, grabado láser UV en metal, moldes de silicona."],
+    ["Docencia y gestión", "Coordinación de laboratorio, prácticas profesionales, cursos de Fusion 360 y Rhino, propuestas técnicas y roadmaps."]
+  ],
+  "explore": [
+    ["Análisis FEA en Fusion 360", "Pandeo lineal (BLF) y análisis estático de piezas mecanizadas; diagnóstico de mallas fallidas por geometría degenerada."],
+    ["Video desde cámaras médicas con FPGA", "Extracción de video MIPI CSI-2 de un ureteroscopio de un solo uso con una FPGA Tang Nano 9K y Raspberry Pi."],
+    ["Fantomas de silicona", "Muestras de Ecoflex, Dragon Skin y Slacker para replicar la sensación del tejido graso."],
+    ["Cámaras PTZ desde Raspberry Pi 5", "Control de cámaras IP Dahua PTZ para seguimiento automático."],
+    ["Energía solar off-grid", "Dimensionamiento de sistemas solares autónomos para equipos de fabricación y estaciones remotas."],
+    ["Visión 3D con Kinect", "Procesamiento de nubes de puntos con libfreenect y Open3D."]
+  ],
+  "services": [
+    ["Prototipado electrónico", "Del requerimiento a un prototipo funcional: selección de componentes, circuito, PCB, firmware e integración."],
+    ["Sistemas embebidos e IoT", "Programación de ESP32, STM32, RP2040 y Raspberry Pi; LED, sensores, comunicación ESP-NOW, LoRa, Zigbee, BLE y Wi-Fi."],
+    ["Visión artificial en el borde", "Detección y seguimiento con YOLO en Raspberry Pi + Hailo, Jetson o Rockchip; dataset, entrenamiento y despliegue."],
+    ["Fabricación digital", "Impresión 3D FDM y resina, CNC (incluido metal hasta 20 × 17 cm), corte y grabado láser CO2, grabado láser UV en metal."],
+    ["Modelado 3D y CAD", "Modelado en Fusion 360 y Rhino/Grasshopper, piezas funcionales, carcasas, moldes y análisis FEA."],
+    ["Cursos y capacitación", "Clases de Fusion 360 y Rhino para estudiantes y profesionales."]
+  ],
+  "services_note": "Cotización por hora con tarifa preferente sobre 10 horas. También disponible en Workana.",
+  "experience": [
+    ["2026", "Ingeniero de proyecto I+D", "Heliboss Chile", "Diseño de una estación autónoma de drones DJI Dock 3 para faena minera remota: energía solar, seguridad con IA y control de acceso."],
+    ["2025 – hoy", "Ingeniero freelance", "Independiente", "Fabricación digital, electrónica y programación para clientes. Impresiones técnicas para minería (Pronect), ingeniero electrónico del proyecto VIU Babestu, manufactura para Balnearios Populares y Maqueta Interactiva Santiago."],
+    ["2025", "Fundador (proyecto pausado)", "Itera Studio", "Estudio de desarrollo tecnológico en electrónica, software y diseño."],
+    ["2019 – 2025", "Coordinador de laboratorio", "FabHaus UC · Facultad de Arquitectura, Diseño y Estudios Urbanos", "Administración y logística del laboratorio de fabricación digital, prácticas profesionales y apoyo técnico a proyectos de título."],
+    ["2017", "Técnico electrónico", "GSM Pro", "Reparación de dispositivos móviles, consolas y computadores."]
+  ],
+  "education": [
+    ["2025", "Magíster en Diseño Avanzado (MADA)", "Pontificia Universidad Católica de Chile", "Aprobado con distinción máxima. Tesis: BeeNet (ex ReTeCra)."],
+    ["2014 – 2019", "Ingeniero en Electrónica", "Universidad Tecnológica de Chile INACAP, Santiago", "Título profesional."],
+    ["2010 – 2013", "Ingeniería Civil Electrónica (3 años)", "Pontificia Universidad Católica de Valparaíso", "Formación en ciencias básicas e ingeniería."],
+    ["2021", "Cursos de programación", "UC Santa Cruz · UC Irvine (Coursera)", "C for Everyone: Programming Fundamentals · The Arduino Platform and C Programming."]
+  ]
+},
+"projects": [
+{
+  "slug": "estacion-drones", "num": "01", "hue": 205, "wide": true,
+  "title": "Estación autónoma de <em>drones</em>", "title_plain": "Estación autónoma de drones", "short": "Dock 3",
+  "context": "Heliboss Chile · 2026",
+  "summary": "Estación DJI Dock 3 para vigilancia autónoma en una faena minera remota, sin red eléctrica, con energía solar, seguridad basada en IA y control de acceso inalámbrico.",
+  "tags": ["Edge AI", "Energía solar", "Radar", "YOLO", "LoRa / Zigbee", "CAD"],
+  "facts": [["Rol", "Diseño e ingeniería de punta a punta (proyecto individual)"], ["Lugar", "Faena minera, región de Antofagasta"], ["Año", "2026"], ["Entregables", "Propuesta técnica a 6 meses, roadmap interactivo, prototipos, CAD del tráiler"]],
+  "sections": [
+    {"h": "Desafío", "p": ["Operar un dron de forma autónoma en una faena minera aislada del desierto de Atacama, sin conexión a la red eléctrica, con condiciones extremas de temperatura y polvo, y con la necesidad de detectar intrusiones de personas o drones no autorizados."]},
+    {"h": "Solución propuesta", "p": ["Diseñé una estación móvil completa en torno al DJI Dock 3: un sistema solar autónomo montado sobre un tráiler, una capa de seguridad con visión artificial y cámaras PTZ, y un control de acceso inalámbrico para el personal."],
+     "list": ["Energía solar off-grid con baterías de litio Huawei ESM-48150B1", "Cómputo de IA definido en NVIDIA Jetson Orin NX 16 GB para analítica de video", "Control de acceso por LoRa y Zigbee con cerradura NFC", "Modelado CAD del tráiler que transporta la estación", "Propuesta formal a 6 meses y roadmap HTML interactivo de objetivos de hardware"]},
+    {"h": "Prototipo y validación", "p": ["Para avanzar mientras llegaba el hardware definitivo, construí prototipos funcionales con Raspberry Pi, ESP32 y una cámara web. La demostración más sólida combinó un radar Waveshare A121 con seguimiento de personas por cámara como doble verificación, activando alarmas sonoras y luminosas. También probé detección de drones con YOLO26 como base para un seguimiento con cámara secundaria y gimbal."]},
+    {"h": "Aprendizajes", "p": ["La fusión de sensores (radar + visión) reduce falsas alarmas frente a usar solo cámara, y el límite de memoria y cómputo del hardware de prueba confirmó la necesidad de una plataforma dedicada como Jetson para operación continua."]}
+  ]
+},
+{
+  "slug": "maqueta-santiago", "num": "02", "hue": 30, "wide": true,
+  "title": "Maqueta Interactiva <em>Santiago</em>", "title_plain": "Maqueta Interactiva Santiago", "short": "Maqueta",
+  "context": "Freelance · 2026",
+  "cover": {"src": "img/header-bg.jpg", "alt": "Maqueta interactiva del distrito financiero de Santiago iluminada"},
+  "summary": "Maqueta educativa e interactiva a escala 1:500 del distrito financiero de Santiago, con más de mil LED controlados desde tablets.",
+  "tags": ["ESP32-S3", "FreeRTOS", "SK6812", "Android", "Rhino + Grasshopper", "Láser CO2", "Impresión 3D"],
+  "facts": [["Rol", "Electrónica, firmware, app de control y fabricación"], ["Colaboración", "Trinidad Murua, arquitecta"], ["Escala", "1:500"], ["Iluminación", "687+ LED SK6812 en edificios + base de 352 LED ámbar"]],
+  "sections": [
+    {"h": "El proyecto", "p": ["Una maqueta urbana pensada para enseñar ciudad: los edificios, plazas y el tren elevado se iluminan y animan desde una interfaz táctil, lo que permite a niños y adultos explorar el distrito financiero de Santiago jugando."]},
+    {"h": "Qué hice", "list": ["Diseño paramétrico de volúmenes en Rhino + Grasshopper y piezas en Fusion 360", "Fabricación con impresión 3D y corte láser CO2", "Firmware para ESP32-S3: más de 1.000 LED direccionables SK6812 y animaciones", "Depuración del enrutamiento UART del ESP32-S3", "Eliminación del parpadeo (flicker) en la torre Santa María ajustando tiempos en FreeRTOS", "Apps Android para la interfaz de control en tablets", "Portafolio bilingüe A3 (general y técnico) para clientes e inversionistas"]},
+    {"h": "Resultado", "p": ["La maqueta se probó con estudiantes en un colegio, que la recorrieron y controlaron de forma autónoma desde las tablets."]}
+  ],
+  "gallery": [
+    {"video": "video/reel-maqueta.mp4", "poster": "img/header-bg.jpg", "caption": "Reel del proceso: diseño paramétrico, fabricación, iluminación e interacción."}
+  ]
+},
+{
+  "slug": "beenet", "num": "03", "hue": 45,
+  "title": "Bee<em>Net</em>", "title_plain": "BeeNet", "short": "BeeNet",
+  "context": "Tesis Magíster MADA UC · 2025",
+  "cover": {"src": "img/beenet-main.jpg", "alt": "Módulos hexagonales de BeeNet instalados sobre una colmena"},
+  "summary": "Sistema modular y solar que detecta varroa y avispas chaqueta amarilla en la colmena con visión artificial local, y avisa al apicultor con luces, sin emitir radiofrecuencia.",
+  "tags": ["Raspberry Pi 5", "Hailo-8L", "YOLO", "Energía solar", "Impresión 3D", "Reciclaje"],
+  "facts": [["Contexto", "Proyecto de título, Magíster en Diseño Avanzado UC (distinción máxima)"], ["Nombre anterior", "ReTeCra"], ["Año", "2025"], ["Prueba", "Colmenas reales, temporada 2025"]],
+  "sections": [
+    {"h": "El problema", "p": ["Los apicultores deben abrir e inspeccionar cada colmena para conocer su estado. Eso toma tiempo, estresa a las abejas y deja sin información entre una visita y otra, justo cuando amenazas como el ácaro varroa o la avispa chaqueta amarilla avanzan rápido."]},
+    {"h": "La solución", "p": ["BeeNet es un sistema de reconocimiento de factores de peligro para las abejas. Sus módulos hexagonales, inspirados en el panal, se instalan en la colmena, detectan varroa y chaqueta amarilla con visión artificial y avisan al apicultor con señales de luz. Funciona de forma local y sin señales inalámbricas, para no interferir con las abejas, y es autónomo gracias a paneles solares y baterías."]},
+    {"h": "Características técnicas", "list": ["Raspberry Pi 5 con acelerador Hailo-8L (26 TOPS)", "Cámaras de urología de un solo uso, esterilizadas y recicladas", "Panel solar de 70 W y baterías intercambiables", "Carcasa modular hexagonal impresa en 3D", "Modelos de clasificación, detección, segmentación, seguimiento y pose", "Panel local con alertas configurables"]},
+    {"h": "Resultado", "p": ["El sistema se instaló y probó en colmenas reales durante la temporada 2025: detectó varroa y redujo la cantidad de inspecciones visuales necesarias."]}
+  ],
+  "gallery": [
+    {"src": "img/beenet-detalle1.jpg", "alt": "Tareas de visión: clasificación, detección, segmentación, seguimiento y pose", "caption": "Tareas de visión artificial entrenadas para el sistema."},
+    {"video": "video/varroa.mp4", "poster": "img/varroa-poster.jpg", "caption": "Detección de varroa en tiempo real."}
+  ],
+  "links": [["Presentación del proyecto (Canva)", "https://canva.link/684w0c1u7g31ppg"]]
+},
+{
+  "slug": "sentires", "num": "04", "hue": 330,
+  "title": "<em>Sentires</em>", "title_plain": "Sentires", "short": "Sentires",
+  "context": "Electrónica · Proyecto de título Diseño UC · 2024",
+  "summary": "Indumentaria inteligente para danza contemporánea interactiva: las prendas de los bailarines se iluminan según el estado de los espectadores, que llevan pulseras con sensores.",
+  "tags": ["ESP32", "ESP-NOW", "WS2812", "MAX30102", "MPU9250", "Wearables"],
+  "facts": [["Rol", "Asesoría y desarrollo electrónico"], ["Autora", "Aranda Feres Ojeda, Diseño UC"], ["Caso", "Obra Decisiones Compartidas, de Paulina Mellado"], ["Año", "2024"]],
+  "sections": [
+    {"h": "El proyecto", "p": ["Sentires se centra en la relación entre intérprete y espectador en obras participativas de danza. Las pulseras del público miden ritmo cardíaco y movimiento, y esa información enciende luces en la indumentaria de los bailarines, haciendo visible el efecto de la participación del público."]},
+    {"h": "Mi aporte", "p": ["Formé parte del equipo técnico durante todo el desarrollo, apoyando la arquitectura electrónica, la resolución de problemas de conexión de sensores y el código, y figuro como responsable de la electrónica en la estrategia de implementación del proyecto."],
+     "list": ["Microcontroladores ESP32 (LilyGO) programados en Arduino", "Comunicación inalámbrica pulsera → prenda por ESP-NOW", "Sensores MAX30102 (ritmo cardíaco) y MPU9250 (aceleración)", "Tiras LED WS2812 integradas en la prenda"]}
+  ]
+},
+{
+  "slug": "griip", "num": "05", "hue": 150,
+  "title": "<em>Griip</em>", "title_plain": "Griip", "short": "Griip",
+  "context": "Fabricación y medición · Proyecto de título Diseño UC · 2024",
+  "summary": "Grip de biomaterial para máquinas de tatuar que reduce la vibración transmitida a la mano del tatuador y previene lesiones como la tendinitis.",
+  "tags": ["Fusion 360", "Impresión 3D", "Moldes de silicona", "Arduino", "Sensor piezoeléctrico"],
+  "facts": [["Rol", "Diseño de moldes, impresión 3D y banco de medición"], ["Autora", "Michelle Fellay Thomas, Diseño UC"], ["Año", "2024"]],
+  "sections": [
+    {"h": "El proyecto", "p": ["Los tatuadores trabajan muchas horas con motricidad fina y vibración constante, lo que provoca lesiones por sobrecarga. Griip propone un agarre de biomaterial ergonómico, desarrollado en co-creación con tatuadores."]},
+    {"h": "Mi aporte", "list": ["Conexión del proyecto con el biomaterial amortiguador desarrollado por el FabLab de la Universidad de Chile", "Modelado e impresión 3D de moldes negativos en PLA para fabricar moldes de silicona", "Banco de pruebas con Arduino y sensor piezoeléctrico para comparar la vibración de la máquina rotativa con y sin el grip"]}
+  ]
+},
+{
+  "slug": "mini-consola", "num": "06", "hue": 265,
+  "title": "Mini consola <em>retro</em>", "title_plain": "Mini consola retro", "short": "PCB",
+  "context": "Proyecto personal · En desarrollo",
+  "summary": "PCB a medida para una consola portátil basada en Raspberry Pi Zero 2 W, con pantalla táctil, batería, audio estéreo y controles USB.",
+  "tags": ["Diseño de PCB", "Raspberry Pi Zero 2 W", "RP2040", "Gestión de energía", "Audio"],
+  "facts": [["Rol", "Arquitectura, selección de componentes y PCB"], ["Estado", "En desarrollo"]],
+  "sections": [
+    {"h": "Arquitectura", "list": ["Raspberry Pi Zero 2 W conectada por pogo pins a sus test points, sin cables", "Pantalla IPS de 3\" 480×854 (ST7701, DPI RGB565) con táctil capacitivo GT911", "Carga USB-C con power path (BQ25606), boost a 5 V (TPS61088) y fuel gauge MAX17048", "Hub USB FE1.1s de 4 puertos", "RP2040 como gamepad USB HID", "Audio con DAC USB PCM2704 y amplificador clase D PAM8403"]}
+  ]
+},
+{
+  "slug": "vision-borde", "num": "07", "hue": 175,
+  "title": "Visión artificial <em>en el borde</em>", "title_plain": "Visión artificial en el borde", "short": "Edge AI",
+  "context": "Proyecto propio",
+  "summary": "Reconocimiento de productos no perecibles con YOLOv8n corriendo en una placa Luckfox Pico Mini B de bajo costo, con base de datos local.",
+  "tags": ["YOLOv8", "Rockchip RKNN", "Luckfox Pico", "SQLite", "Dataset propio"],
+  "facts": [["Hardware", "Luckfox Pico Mini B (RV1103, NPU 0,5 TOPS)"], ["Entrenamiento", "GPU local RTX 4090"], ["Dataset", "500+ fotos propias"]],
+  "sections": [
+    {"h": "Qué hice", "list": ["Captura y etiquetado de un dataset de más de 500 fotos de productos (Roboflow / Label Studio)", "Entrenamiento local de YOLOv8n en GPU", "Conversión y despliegue con RKNN-Toolkit2 en el NPU del RV1103", "Base de datos de productos en SQLite"]}
+  ]
+},
+{
+  "slug": "fabhaus", "num": "08", "hue": 15,
+  "title": "FabHaus <em>UC</em>", "title_plain": "FabHaus UC", "short": "FabHaus",
+  "context": "Coordinación de laboratorio · 2019 – 2025",
+  "summary": "Casi seis años coordinando el laboratorio de fabricación digital de la Facultad de Arquitectura, Diseño y Estudios Urbanos de la UC.",
+  "tags": ["Gestión de laboratorio", "Impresión 3D", "CNC", "Láser", "Docencia"],
+  "facts": [["Cargo", "Coordinador de laboratorio"], ["Institución", "Pontificia Universidad Católica de Chile"], ["Período", "Julio 2019 – Marzo 2025"]],
+  "sections": [
+    {"h": "Responsabilidades", "list": ["Administración y logística del laboratorio y sus equipos de fabricación digital", "Encargado de prácticas profesionales", "Apoyo técnico a proyectos de título en electrónica, modelado e impresión 3D, entre ellos Sentires y Griip", "Capacitación de estudiantes en el uso de máquinas y software (CAD, slicing, controladores)"]}
+  ]
+}
+]
+}
